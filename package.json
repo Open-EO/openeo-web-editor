@@ -58,7 +58,7 @@
     "@radiantearth/stac-migrate": "^2.0.0",
     "@tmcw/togeojson": "^5.5.0",
     "ajv": "^6.12.6",
-    "axios": "^1.0.0",
+    "axios": "^1.23.0",
     "chart.js": "^3.7.1",
     "chartjs-adapter-luxon": "^1.1.0",
     "codemirror": "^5.58.2",
